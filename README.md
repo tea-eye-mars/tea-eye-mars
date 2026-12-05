@@ -1,6 +1,6 @@
 # Hi, I'm Thuso Itumeleng Masiteng 👋
 
-**IT System Support Learner** | **BSc Information Technology (NWU)** | **Cybersecurity Security**
+**IT System Support Learner** | **BSc Information Technology (NWU)** | **Cybersecurity**
 
 Based in Gauteng, South Africa. With a BSc IT foundation (90% distinction in programming fundamentals) and enterprise IT infrastructure training, I build automation scripts, practice defensive and offensive security labs, and document technical vulnerabilities in plain business language.
 
