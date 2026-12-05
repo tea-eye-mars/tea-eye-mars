@@ -1,6 +1,6 @@
 ### Thuso Itumeleng Masiteng
 
-**IT System Support Learner @ HCLTech** · **BSc IT (NWU)** · **Cybersecurity**
+**IT System Support Learner @ ** · **BSc IT (NWU)** · **Cybersecurity**
 
 * **Focus:** CompTIA A+ & Network+, Linux/Bash automation, and security labs (`HackPath.dev`).
 * **Stack:** Python, Bash, PowerShell, Linux, Windows Server, Nmap, Wireshark, Git.
